@@ -1,0 +1,36 @@
+assign(domain_size,5).
+assign(max_models,-1).
+set(arithmetic).
+list(distinct).
+[a,b,c,d,e].
+end_of_list.
+formulas(assumptions).
+a=0.
+b=1.
+c=2.
+d=3.
+e=4.
+g(x)<2.
+g(a)+g(b)+g(c)+g(d)+g(e)=1.
+f(x)<2.
+f(a)+f(b)+f(c)+f(d)+f(e)>1 & f(a)+f(b)+f(c)+f(d)+f(e)<4.
+
+f(a)=1 <->  g(a)=1.
+f(a)=0 <->  g(a)=0.
+
+f(b)=1 <->  f(a)=1.
+f(b)=1 <->  g(e)=1.
+f(b)=0 <->  g(e)=0.
+f(b)=0 <->  f(a)=0.
+
+f(c)=1 <->  f(a)=0.
+f(c)=0 <->  f(a)=1.
+
+
+f(d)=0 <->  f(a)=1.
+f(d)=1 <->  f(a)=0.
+f(d)=1 <->  g(c)=1.
+f(d)=0 <->  g(c)=0.
+
+f(e)=0 <->  f(d)=0.
+f(e)=1 <->  f(d)=1.
